@@ -13,3 +13,4 @@
     - Перегенить сайт для поддержки поддомена
 1. Завести e-mail адрес для Сообщества
 1. Добавить ссылку на Сообщество в [VK](https://vk.com/dotnetru?act=links)
+1. Сделать репосты о первом митапе в [VK DotNetRu](https://vk.com/dotnetru)(а также в других сообществах), [Telegram'е](https://t.me/DotNetRu), [Twitter'е](https://twitter.com/dotnetru).
