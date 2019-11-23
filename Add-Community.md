@@ -5,6 +5,7 @@
 1. Добавить сообщество на сайт ([должен добавляться из Аудита](https://github.com/DotNetRu/Site/issues/7))
 1. Создать поддомен Сообщества в [DNS](https://www.reg.ru/)
 1. Завести Сообщество в [Audit'е](https://github.com/DotNetRu/Audit) вместе с первым митапом
+1. Обновить wiki
 1. Создать репозиторий для поддомена Сообщества:
     - Запустить [автоматизированную часть](https://github.com/AnatolyKulakov/Boombr/blob/master/src/GitHubBuddy.ps1#L191)
     - Зафиксировать CNAME файл
