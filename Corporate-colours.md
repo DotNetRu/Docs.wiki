@@ -4,16 +4,13 @@
 
 ## Пурпурный
 
-![#68217a](https://placehold.it/15/68217a/ffffff?text=+) [#68217a](http://www.color-hex.com/color/68217a) — главный фоновый цвет.
+![#68217a](https://placehold.it/15/68217a/ffffff?text=+) [#68217a](http://www.color-hex.com/color/68217a) — главный цвет.
 
 ## Фиолетовый
 
-![#cf18fd](https://placehold.it/15/cf18fd/ffffff?text=+) [#cf18fd](http://www.color-hex.com/color/cf18fd) — второстепенный фоновый цвет. Выделение, акцент.
-
-## Чёрный
-
-![#000000](https://placehold.it/15/000000/000000?text=+) [#000000](http://www.color-hex.com/color/000000) — третьестепенный фоновый цвет.
+![#cf18fd](https://placehold.it/15/cf18fd/ffffff?text=+) [#cf18fd](http://www.color-hex.com/color/cf18fd) — второстепенный цвет. Выделение, акцент.
 
 ## Белый
 
-![#ffffff](https://placehold.it/15/ffffff/ffffff?text=+) [#ffffff](http://www.color-hex.com/color/ffffff) — главный текстовый цвет.
+![#ffffff](https://placehold.it/15/ffffff/ffffff?text=+) [#ffffff](http://www.color-hex.com/color/ffffff) — используется как цвет надписей на Пурпурном и Фиолетовом.
+
